@@ -89,3 +89,44 @@ footer small{opacity:.7}
 .btn{display:inline-block;margin-top:12px;background:var(--rosa);color:#fff;font-weight:800;text-decoration:none;padding:14px 26px;border-radius:999px;box-shadow:5px 5px 0 #0c1440}
 .btn:hover{background:#e0186f}
 a:focus-visible,.btn:focus-visible{outline:3px solid var(--cempa);outline-offset:4px}
+
+/* barra de categorías */
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.cats{position:sticky;top:0;z-index:5;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
+  margin:18px calc(-1 * max(16px, env(safe-area-inset-left, 0px))) 0;padding:10px max(16px, env(safe-area-inset-left, 0px));
+  background:rgba(22,35,92,.94);backdrop-filter:blur(6px);border-bottom:2px solid #2c3f9e}
+.cats::-webkit-scrollbar{display:none}
+.cats a{flex:none;color:var(--papel);text-decoration:none;font-weight:800;font-size:.95rem;padding:10px 16px;min-height:44px;display:inline-flex;align-items:center;border-radius:999px;border:2px solid #3a4fb8}
+.cats a:hover{background:var(--rosa);border-color:var(--rosa)}
+@media (min-width:760px){.cats{justify-content:center}}
+section.cat,.combos,.salsas,.catering{scroll-margin-top:76px}
+
+.leyenda{margin:14px 0 0;font-size:.9rem;opacity:.85}
+.leyenda .pill{margin-left:0}
+
+/* catering */
+.catering{margin-top:44px;background:var(--cempa);color:var(--azul);border-radius:22px;padding:26px 24px;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;align-items:center;box-shadow:8px 8px 0 #0c1440}
+.catering h3{font-family:var(--display);font-weight:400;font-size:clamp(1.7rem,5vw,2.3rem);line-height:1.05;margin:0 0 8px;text-wrap:balance}
+.catering p{margin:0}
+.pasos{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.pasos li{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:center;font-weight:600}
+.pasos b{font-family:var(--block);background:var(--azul);color:var(--cempa);width:36px;height:36px;border-radius:50%;display:grid;place-items:center}
+
+.arriba{color:var(--cempa);font-weight:800;text-decoration:none;justify-self:center;padding:10px}
+
+/* imprimir: menú en papel blanco para pegar en el truck */
+@media print{
+  :root{color-scheme:light}
+  body{background:#fff;color:#000;font-size:12pt}
+  .picado,.cats,.arriba,.catering{display:none}
+  h1{text-shadow:none;color:#000}
+  .estrella{transform:none;box-shadow:none;border:3px solid #000;background:#fff;color:#000}
+  .estrella .precio,.item .p,.ticket .p{color:#000;text-shadow:none}
+  section.cat{background:#fff;border:2px solid #000;break-inside:avoid}
+  .cat h3,.combos h3,.salsas h3,footer .big,.tag b{color:#000}
+  .ticket{border:2px solid #000;-webkit-mask:none;mask:none}
+  .item{border-top-color:#999}
+  .grid{gap:14px;margin-top:20px}
+}

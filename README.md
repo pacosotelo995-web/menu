@@ -29,6 +29,22 @@ npx serve .
 2. Busca el platillo y cambia el nombre, la descripción o el precio.
 3. Guarda, haz commit y push. Render publica el cambio solo, en uno o dos minutos.
 
+## Agregar un platillo nuevo (para Paco)
+
+Copia una línea como esta dentro de la categoría que quieras y cambia nombre, precio y descripción:
+
+```html
+<div class="item"><span class="n">Nombre del platillo</span><span class="p">$10</span><span class="d">Descripción corta</span></div>
+```
+
+Etiquetas opcionales junto al nombre: `<span class="pill">Nuevo</span>` (rosa) o `<span class="pill v">Veggie</span>` (verde).
+
+Si agregas una categoría nueva, ponle un `id` a su `<section>` y agrega el enlace en la barra `<nav class="cats">` de arriba.
+
+## Imprimir el menú
+
+Desde el navegador, Imprimir (Ctrl+P): sale en blanco y negro, sin papel picado ni barra, listo para pegar en el truck.
+
 ## Publicación (Render)
 
 - Tipo: **Static Site**
