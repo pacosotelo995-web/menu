@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; base-uri 'none'; form-action 'none'">
 <title>San Judas Tadeo · Food Truck de Comida Mexicana en Chicago</title>
-<meta name="claude:search" content="Menú del food truck mexicano San Judas Tadeo con tacos, platillos grandes, antojitos, bebidas, combos y salsas. Se ve como un pizarrón de calle con papel picado de colores sobre fondo azul marino. Tiene barra de categorías para saltar a cada sección y se puede imprimir.">
+<meta name="claude:search" content="Menú del food truck mexicano San Judas Tadeo con tacos, platillos grandes, antojitos, bebidas, combos, salsas y catering. Se ve como un cartel de calle nocturno: papel picado, un food truck rosa ilustrado bajo una luna amarilla y precios en pizarrón con líneas punteadas. Tiene barra de categorías para saltar a cada sección y se puede imprimir.">
 <meta name="description" content="Menú del food truck San Judas Tadeo de la Familia Sotelo: tacos al pastor, quesabirria, burritos, tortas, elotes y aguas frescas en Chicago.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
@@ -28,27 +28,93 @@
 </head>
 <body id="top">
 
+<svg class="sprites" width="0" height="0" aria-hidden="true">
+  <symbol id="chile" viewBox="0 0 24 24"><path d="M20.5 2.5c-.9 0-1.7.5-2 1.3-1.6-.5-3.3.3-4.1 1.9-1.9 4-4.8 7-9.3 8.6-2.4.9-3 3.4-1.7 4.6 4.3 2.8 13.3-1.6 15.5-10.3.4-1.6 0-2.9-.9-3.7.3-.5.9-.9 1.6-.9z"/></symbol>
+  <symbol id="i-taco" viewBox="0 0 40 40"><path d="M4 30a16 16 0 0 1 32 0z" fill="#ffd36b"/><path d="M8 27c3-6 6-9 12-9s9 3 12 9" fill="none" stroke="#14b37d" stroke-width="3" stroke-linecap="round"/><circle cx="15" cy="22" r="2.4" fill="#ff2e88"/><circle cx="24" cy="21" r="2.4" fill="#ff2e88"/><path d="M4 30a16 16 0 0 1 32 0" fill="none" stroke="#0c1440" stroke-width="2"/></symbol>
+  <symbol id="i-burrito" viewBox="0 0 40 40"><rect x="5" y="12" width="30" height="16" rx="8" fill="#ffd36b" transform="rotate(-20 20 20)"/><path d="M25 9l8 8" stroke="#c98a2b" stroke-width="2" stroke-linecap="round"/><ellipse cx="31" cy="13" rx="3.5" ry="6.5" fill="#14b37d" transform="rotate(-20 31 13)"/></symbol>
+  <symbol id="i-elote" viewBox="0 0 40 40"><ellipse cx="20" cy="18" rx="7" ry="13" fill="#ffd36b"/><g fill="#e9a400"><circle cx="17" cy="11" r="1.6"/><circle cx="23" cy="13" r="1.6"/><circle cx="18" cy="18" r="1.6"/><circle cx="22" cy="22" r="1.6"/><circle cx="17" cy="25" r="1.6"/></g><path d="M13 22c-4 6 0 13 7 14 7-1 11-8 7-14-2 5-5 7-7 7s-5-2-7-7z" fill="#14b37d"/></symbol>
+  <symbol id="i-vaso" viewBox="0 0 40 40"><path d="M10 9h20l-3 26H13z" fill="#fff6e6" opacity=".25"/><path d="M11 15h18l-2.4 20H13.4z" fill="#a98bff"/><path d="M24 3l-3 14" stroke="#ff2e88" stroke-width="2.6" stroke-linecap="round"/><path d="M10 9h20l-3 26H13z" fill="none" stroke="#fff6e6" stroke-width="2"/></symbol>
+</svg>
+
 <div class="picado" aria-hidden="true">
-  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
 </div>
 
-<main class="wrap">
-  <header>
-    <div class="eyebrow">Food Truck · Comida Mexicana</div>
+<header class="hero wrap">
+  <div class="hero-txt">
+    <div class="eyebrow">Food truck · Comida mexicana · Chicago</div>
     <h1>San Judas Tadeo</h1>
-    <div class="tag">Sabor de la calle, directo de <b>Chicago</b> · Un negocio de la <b>Familia Sotelo</b></div>
-  </header>
+    <p class="tag">Sabor de la calle, hecho al momento. Un negocio de la <b>Familia Sotelo</b>.</p>
+    <div class="ctas">
+      <a class="btn" href="#tacos">Ver el menú</a>
+      <a class="btn alt" href="#catering">Catering para fiestas</a>
+    </div>
+  </div>
 
-  <nav class="cats" aria-label="Categorías del menú">
-    <a href="#tacos">Tacos</a>
-    <a href="#grandes">Los Grandes</a>
-    <a href="#antojitos">Antojitos</a>
-    <a href="#bebidas">Bebidas</a>
-    <a href="#combos">Combos</a>
-    <a href="#salsas">Salsas</a>
-    <a href="#catering">Catering</a>
-  </nav>
+  <svg class="truck" viewBox="0 0 520 360" role="img" aria-label="Ilustración del food truck San Judas Tadeo de noche">
+    <defs>
+      <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe29a"/><stop offset="1" stop-color="#ff9f1c"/></linearGradient>
+      <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4b98"/><stop offset="1" stop-color="#d81a6d"/></linearGradient>
+      <radialGradient id="moon" cx=".4" cy=".4" r=".7"><stop offset="0" stop-color="#ffe29a"/><stop offset="1" stop-color="#ffb000"/></radialGradient>
+    </defs>
+    <circle cx="430" cy="78" r="58" fill="url(#moon)"/>
+    <circle cx="410" cy="64" r="8" fill="#f5a300" opacity=".5"/><circle cx="448" cy="98" r="5" fill="#f5a300" opacity=".5"/>
+    <g fill="#fff6e6"><circle cx="60" cy="40" r="2"/><circle cx="150" cy="22" r="1.6"/><circle cx="300" cy="34" r="2"/><circle cx="350" cy="140" r="1.4"/><circle cx="30" cy="130" r="1.6"/></g>
+    <g class="vapor" fill="none" stroke="#fff6e6" stroke-width="4" stroke-linecap="round" opacity=".55">
+      <path d="M150 70c-10-12 10-18 0-32"/><path d="M180 66c-10-12 10-18 0-32"/>
+    </g>
+    <ellipse cx="270" cy="330" rx="235" ry="14" fill="#0a1238"/>
+    <!-- cabina -->
+    <path d="M440 150h28c16 0 24 8 29 22l13 46c3 9 4 14 4 22v46c0 14-8 22-22 22h-52z" fill="#c4155f"/>
+    <path d="M452 166h16c8 0 12 4 14 11l10 36h-40z" fill="#9fd4ff"/>
+    <path d="M456 170h10l-8 30h-6z" fill="#fff" opacity=".45"/>
+    <rect x="498" y="262" width="14" height="10" rx="3" fill="#ffe29a"/>
+    <!-- caja -->
+    <rect x="36" y="112" width="412" height="194" rx="24" fill="url(#body)"/>
+    <rect x="36" y="112" width="412" height="10" rx="5" fill="#fff" opacity=".22"/>
+    <rect x="36" y="252" width="412" height="22" fill="#ffb000"/>
+    <rect x="36" y="274" width="412" height="6" fill="#0c1440" opacity=".25"/>
+    <!-- letrero -->
+    <rect x="80" y="70" width="320" height="50" rx="12" fill="#16235c" stroke="#ffb000" stroke-width="4"/>
+    <text x="240" y="104" text-anchor="middle" font-family="Bowlby One, Impact, sans-serif" font-size="25" fill="#ffb000" letter-spacing="1">SAN JUDAS TADEO</text>
+    <!-- ventanilla -->
+    <rect x="84" y="150" width="270" height="86" rx="10" fill="url(#glow)"/>
+    <g fill="#16235c" opacity=".85">
+      <rect x="104" y="166" width="70" height="44" rx="4"/>
+      <circle cx="270" cy="186" r="16"/><path d="M244 236c0-22 12-32 26-32s26 10 26 32z"/>
+    </g>
+    <g stroke="#ffb000" stroke-width="3" stroke-linecap="round"><path d="M114 178h40"/><path d="M114 188h50"/><path d="M114 198h32"/></g>
+    <!-- toldo -->
+    <g>
+      <rect x="74" y="132" width="290" height="22" fill="#fff6e6"/>
+      <g fill="#14b37d"><rect x="74" y="132" width="29" height="22"/><rect x="132" y="132" width="29" height="22"/><rect x="190" y="132" width="29" height="22"/><rect x="248" y="132" width="29" height="22"/><rect x="306" y="132" width="29" height="22"/></g>
+      <g fill="#fff6e6"><circle cx="117.5" cy="154" r="14.5"/><circle cx="175.5" cy="154" r="14.5"/><circle cx="233.5" cy="154" r="14.5"/><circle cx="291.5" cy="154" r="14.5"/><circle cx="349.5" cy="154" r="14.5"/></g>
+      <g fill="#14b37d"><circle cx="88.5" cy="154" r="14.5"/><circle cx="146.5" cy="154" r="14.5"/><circle cx="204.5" cy="154" r="14.5"/><circle cx="262.5" cy="154" r="14.5"/><circle cx="320.5" cy="154" r="14.5"/></g>
+      <rect x="74" y="132" width="290" height="4" fill="#fff" opacity=".35"/>
+    </g>
+    <!-- mostrador -->
+    <rect x="74" y="234" width="290" height="12" rx="4" fill="#fff6e6"/>
+    <g><rect x="110" y="222" width="26" height="12" rx="3" fill="#14b37d"/><rect x="146" y="218" width="18" height="16" rx="3" fill="#a98bff"/><path d="M300 234a14 14 0 0 1 28 0z" fill="#ffd36b"/></g>
+    <!-- puerta lateral -->
+    <rect x="384" y="150" width="46" height="100" rx="8" fill="#e0186f" stroke="#c4155f" stroke-width="3"/>
+    <circle cx="420" cy="202" r="3.5" fill="#ffb000"/>
+    <!-- llantas -->
+    <g><circle cx="130" cy="306" r="32" fill="#0c1440"/><circle cx="130" cy="306" r="14" fill="#c9cfe8"/><circle cx="130" cy="306" r="5" fill="#0c1440"/></g>
+    <g><circle cx="420" cy="306" r="32" fill="#0c1440"/><circle cx="420" cy="306" r="14" fill="#c9cfe8"/><circle cx="420" cy="306" r="5" fill="#0c1440"/></g>
+  </svg>
+</header>
 
+<nav class="cats" aria-label="Categorías del menú">
+  <a href="#tacos">Tacos</a>
+  <a href="#grandes">Los Grandes</a>
+  <a href="#antojitos">Antojitos</a>
+  <a href="#bebidas">Bebidas</a>
+  <a href="#combos">Combos</a>
+  <a href="#salsas">Salsas</a>
+  <a href="#catering">Catering</a>
+</nav>
+
+<main class="wrap">
   <div class="estrella">
     <div class="sello" aria-label="La más pedida">LA<br>MÁS<br>PEDIDA</div>
     <div>
@@ -60,7 +126,7 @@
 
   <div class="grid">
     <section class="cat c-cempa" id="tacos" aria-labelledby="h-tacos">
-      <h3 id="h-tacos"><span class="dot" aria-hidden="true"></span>TACOS</h3>
+      <h3 id="h-tacos"><svg class="ico" aria-hidden="true"><use href="#i-taco"/></svg>Tacos</h3>
       <div class="item"><span class="n">Al Pastor <span class="pill">Del trompo</span></span><span class="p">$11</span><span class="d">Orden de 3 · piña, cebolla, cilantro</span></div>
       <div class="item"><span class="n">Asada</span><span class="p">$12</span><span class="d">Orden de 3 · res a la parrilla</span></div>
       <div class="item"><span class="n">Chorizo</span><span class="p">$11</span><span class="d">Orden de 3 · chorizo de la casa</span></div>
@@ -69,7 +135,7 @@
     </section>
 
     <section class="cat c-rosa" id="grandes" aria-labelledby="h-grandes">
-      <h3 id="h-grandes"><span class="dot" aria-hidden="true"></span>LOS GRANDES</h3>
+      <h3 id="h-grandes"><svg class="ico" aria-hidden="true"><use href="#i-burrito"/></svg>Los Grandes</h3>
       <div class="item"><span class="n">Burrito</span><span class="p">$14</span><span class="d">Arroz, frijoles, queso, crema y guacamole</span></div>
       <div class="item"><span class="n">Torta</span><span class="p">$13</span><span class="d">Bolillo, frijoles, aguacate, jalapeño</span></div>
       <div class="item"><span class="n">Quesadilla Gringa</span><span class="p">$12</span><span class="d">Tortilla de harina, pastor y queso fundido</span></div>
@@ -77,14 +143,14 @@
     </section>
 
     <section class="cat c-verde" id="antojitos" aria-labelledby="h-antojitos">
-      <h3 id="h-antojitos"><span class="dot" aria-hidden="true"></span>ANTOJITOS</h3>
+      <h3 id="h-antojitos"><svg class="ico" aria-hidden="true"><use href="#i-elote"/></svg>Antojitos</h3>
       <div class="item"><span class="n">Elote <span class="pill v">Veggie</span></span><span class="p">$6</span><span class="d">Mayonesa, queso cotija, chile y limón</span></div>
       <div class="item"><span class="n">Esquite <span class="pill v">Veggie</span></span><span class="p">$6</span><span class="d">En vaso, con todo</span></div>
       <div class="item"><span class="n">Nachos Locos</span><span class="p">$10</span><span class="d">Totopos, queso, frijoles, tu carne favorita</span></div>
     </section>
 
     <section class="cat c-morado" id="bebidas" aria-labelledby="h-bebidas">
-      <h3 id="h-bebidas"><span class="dot" aria-hidden="true"></span>BEBIDAS</h3>
+      <h3 id="h-bebidas"><svg class="ico" aria-hidden="true"><use href="#i-vaso"/></svg>Bebidas</h3>
       <div class="item"><span class="n">Agua Fresca 24 oz</span><span class="p">$5</span><span class="d">Horchata · Jamaica · Tamarindo</span></div>
       <div class="item"><span class="n">Jarritos</span><span class="p">$3</span><span class="d">Mandarina, tamarindo, toronja</span></div>
       <div class="item"><span class="n">Coca de vidrio</span><span class="p">$4</span><span class="d">Hecha en México</span></div>
@@ -95,21 +161,21 @@
   <section class="combos" id="combos" aria-labelledby="h-combos">
     <h3 id="h-combos">Combos</h3>
     <div class="tickets">
-      <div class="ticket"><div class="num">COMBO 1</div><h4>El Clásico</h4><p>3 tacos al pastor + agua fresca</p><div class="p">$15</div></div>
-      <div class="ticket"><div class="num">COMBO 2</div><h4>El Birriero</h4><p>Quesabirria + consomé + Jarrito</p><div class="p">$17</div></div>
-      <div class="ticket"><div class="num">COMBO 3</div><h4>Pa' Compartir</h4><p>10 tacos surtidos + 2 aguas grandes</p><div class="p">$38</div></div>
+      <div class="ticket"><div class="num">Combo 1</div><h4>El Clásico</h4><p>3 tacos al pastor + agua fresca</p><div class="p">$15</div></div>
+      <div class="ticket"><div class="num">Combo 2</div><h4>El Birriero</h4><p>Quesabirria + consomé + Jarrito</p><div class="p">$17</div></div>
+      <div class="ticket"><div class="num">Combo 3</div><h4>Pa' Compartir</h4><p>10 tacos surtidos + 2 aguas grandes</p><div class="p">$38</div></div>
     </div>
   </section>
 
   <section class="salsas" id="salsas" aria-labelledby="h-salsas">
-    <h3 id="h-salsas">SALSAS DE LA CASA</h3>
+    <h3 id="h-salsas">Salsas de la casa</h3>
     <div class="chips">
-      <span>Verde <i aria-label="picante bajo">🌶</i></span>
-      <span>Roja <i aria-label="picante medio">🌶🌶</i></span>
-      <span>Aguacate <i aria-label="picante bajo">🌶</i></span>
-      <span>Habanero <i aria-label="picante alto">🌶🌶🌶</i></span>
+      <span>Verde <i class="ch" aria-label="picante bajo"><svg><use href="#chile"/></svg></i></span>
+      <span>Roja <i class="ch" aria-label="picante medio"><svg><use href="#chile"/></svg><svg><use href="#chile"/></svg></i></span>
+      <span>Aguacate <i class="ch" aria-label="picante bajo"><svg><use href="#chile"/></svg></i></span>
+      <span>Habanero <i class="ch" aria-label="picante alto"><svg><use href="#chile"/></svg><svg><use href="#chile"/></svg><svg><use href="#chile"/></svg></i></span>
     </div>
-    <p class="leyenda"><span class="pill v">Veggie</span> sin carne · 🌶 picante bajo · 🌶🌶 medio · 🌶🌶🌶 alto</p>
+    <p class="leyenda"><span class="pill v">Veggie</span> sin carne · <i class="ch" aria-hidden="true"><svg><use href="#chile"/></svg></i> bajo · <i class="ch" aria-hidden="true"><svg><use href="#chile"/></svg><svg><use href="#chile"/></svg></i> medio · <i class="ch" aria-hidden="true"><svg><use href="#chile"/></svg><svg><use href="#chile"/></svg><svg><use href="#chile"/></svg></i> alto</p>
   </section>
 
   <section class="catering" id="catering" aria-labelledby="h-catering">
@@ -117,20 +183,22 @@
       <h3 id="h-catering">¿Una fiesta? Llevamos el truck.</h3>
       <p>Bodas, quinceañeras, bautizos, eventos de trabajo y fiestas de cuadra. Taquiza al pastor, birria y aguas frescas para tu gente.</p>
     </div>
-    <ul class="pasos">
+    <ol class="pasos">
       <li><b>1</b> Mándanos mensaje en Instagram o pregunta en la ventanilla</li>
       <li><b>2</b> Dinos fecha, lugar y cuántas personas</li>
       <li><b>3</b> Te armamos el menú y el precio</li>
-    </ul>
+    </ol>
   </section>
+</main>
 
-  <footer>
-    <a class="arriba" href="#top">↑ Volver al menú</a>
+<footer>
+  <div class="wrap foot">
     <div class="big">Síguenos para saber dónde estamos hoy</div>
     <div>Búscanos en Instagram y TikTok · Catering para eventos y fiestas</div>
     <div>Propietarios: <b>Familia Sotelo</b></div>
     <small>Aceptamos tarjeta, efectivo y pagos con el celular</small>
-  </footer>
-</main>
+    <a class="arriba" href="#top">↑ Volver arriba</a>
+  </div>
+</footer>
 </body>
 </html>
