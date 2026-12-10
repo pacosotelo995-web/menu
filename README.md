@@ -12,7 +12,7 @@ Es un sitio **estático**: solo HTML y CSS. No tiene servidor, base de datos, fo
 | `styles.css` | Colores, letras y diseño |
 | `404.html` | Página que sale cuando un enlace no existe |
 | `favicon.svg`, `favicon.png` | Iconito de la pestaña del navegador |
-| `img/lonchera.jpg`, `img/lonchera-800.jpg` | Foto de la lonchera en la portada (grande y para celular) |
+| `img/lonchera-fiesta.jpg`, `img/lonchera-fiesta-800.jpg` | Foto de la lonchera en la portada (grande y para celular) |
 | `og-image.png` | Imagen que sale al compartir el enlace en Facebook, WhatsApp, etc. |
 | `robots.txt` | Permite que Google encuentre la página |
 
